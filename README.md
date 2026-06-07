@@ -5,6 +5,20 @@ forms, build macro-based meal plans, manage subscriptions, and answer meal-chang
 Clients can review their current recurring meal plan, maintain profile details, submit intake information, and
 send feedback to their assigned coach.
 
+## Product Preview
+
+<p align="center">
+  <img src="docs/screenshots/landing.png" alt="Faraga Fitness login and registration screen" width="100%">
+</p>
+
+| Coach overview | Client management |
+| --- | --- |
+| ![Faraga Fitness coach dashboard](docs/screenshots/coach-dashboard.png) | ![Faraga Fitness client management](docs/screenshots/client-management.png) |
+
+### Athlete Experience
+
+![Faraga Fitness athlete dashboard](docs/screenshots/athlete-dashboard.png)
+
 ## Stack
 
 - Next.js App Router and React
